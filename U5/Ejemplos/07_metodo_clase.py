@@ -14,7 +14,7 @@ class Rectangulo:
         print(f"Rectángulo con base {self.base} y altura {self.altura}")
 
     @classmethod
-    def contar_rectangulos(cls):
+    def contar_rectangulos(cls): #cls hace referencia a la clase en sí
         return cls.rectangulos
 
 rectangulo = Rectangulo(4,5)
