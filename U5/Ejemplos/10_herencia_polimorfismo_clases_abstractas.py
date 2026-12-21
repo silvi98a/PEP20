@@ -64,7 +64,7 @@ class Ciclo:
 
     def __init__(self, nombre):
         self.__nombre = nombre
-        self.__miembros = []
+        self.__miembros = [] #lista
 
     def aniadir_miembro(self, persona):
         self.__miembros.append(persona)
